@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiran Samantha D S — Cybersecurity &amp; Networking Portfolio</title>
+<meta name="description" content="Portfolio of Kiran Samantha D S: network security, Python automation and Cisco network design, presented as a Minecraft world.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky:#7aa9ff; --sky2:#bcd6ff; --grass:#5fa23a; --grass2:#7cc24d; --dirt:#8a6240; --dirt2:#6e4c30;
+  --stone:#7d7d7d; --stone2:#5f5f5f; --panel:#c6c6c6; --ink:#1d1d1d; --gold:#ffd83a; --dia:#3fe0d0; --red:#d8412f; --emerald:#2fd36b;
+  --txt:#f4f4f4; --px:'Press Start 2P',ui-monospace,monospace; --vt:'VT323',ui-monospace,Menlo,monospace;
+}
+[data-time="night"]{--sky:#0b1030; --sky2:#1b2455; --grass:#3f7a2b; --grass2:#4f9636; --dirt:#5d412b; --dirt2:#46301f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px;image-rendering:pixelated}
+body{font-family:var(--vt);font-size:23px;line-height:1.3;color:var(--txt);background:var(--dirt2);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:4px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+/* blocky bevel */
+.mc{background:var(--panel);color:var(--ink);border:4px solid #000;box-shadow:inset 4px 4px 0 #fff,inset -4px -4px 0 #555}
+.dark{background:#2b2b2b;color:var(--txt);border:4px solid #000;box-shadow:inset 4px 4px 0 #555,inset -4px -4px 0 #111}
+.btn{display:inline-block;font-family:var(--px);font-size:12px;line-height:1.5;padding:14px 18px;text-align:center;cursor:pointer;color:#fff;text-shadow:2px 2px #3f3f3f;
+  background:var(--stone);border:4px solid #000;box-shadow:inset 4px 4px 0 #b4b4b4,inset -4px -4px 0 #4a4a4a}
+.btn:hover{background:#6f7fc0;box-shadow:inset 4px 4px 0 #a9b6f0,inset -4px -4px 0 #3b4780}
+.btn.g{background:var(--grass);box-shadow:inset 4px 4px 0 #9be06a,inset -4px -4px 0 #2f6a1b}
+.btn.g:hover{background:var(--grass2)}
+header{position:sticky;top:0;z-index:50;background:#1d1d1dee;border-bottom:4px solid #000}
+nav{display:flex;align-items:center;justify-content:space-between;gap:10px;height:58px}
+.brand{font-family:var(--px);font-size:12px;color:var(--gold);text-shadow:2px 2px #3a2f00}
+.links{display:flex;gap:4px}
+.links a{font-family:var(--px);font-size:9px;padding:10px 8px;color:#ddd}
+.links a:hover{background:#ffffff22;color:var(--gold)}
+#tt{font-family:var(--px);font-size:9px;padding:9px 10px}
+@media(max-width:900px){.links{display:none}}
+/* hero */
+.hero{position:relative;background:linear-gradient(var(--sky) 0 62%,var(--sky2));padding:70px 0 0;overflow:hidden;transition:background .6s}
+.cloud{position:absolute;height:32px;width:140px;background:#fff;box-shadow:32px -32px 0 #fff,64px -32px 0 #fff,96px 0 0 #fff,-32px 0 0 #fff;opacity:.9;animation:drift 70s linear infinite}
+.cloud.b{top:150px;animation-duration:110s;animation-delay:-40s;transform:scale(.7)}
+.cloud.c{top:60px;animation-duration:90s;animation-delay:-70s}
+[data-time="night"] .cloud{background:#556;box-shadow:32px -32px 0 #556,64px -32px 0 #556,96px 0 0 #556,-32px 0 0 #556;opacity:.5}
+@keyframes drift{from{left:-240px}to{left:100%}}
+.orb{position:absolute;top:44px;right:12%;width:64px;height:64px;background:#ffe45c;box-shadow:0 0 0 8px #ffe45c55;transition:all .6s}
+[data-time="night"] .orb{background:#e8ecff;box-shadow:0 0 0 8px #e8ecff22,inset -16px -8px 0 #b9c0e6}
+.stars{position:absolute;inset:0;opacity:0;transition:opacity .6s;background-image:radial-gradient(#fff 50%,transparent 51%);background-size:3px 3px;-webkit-mask:repeating-radial-gradient(circle at 20% 30%,#000 0 1px,transparent 1px 97px);mask:repeating-radial-gradient(circle at 20% 30%,#000 0 1px,transparent 1px 97px)}
+[data-time="night"] .stars{opacity:.8}
+.hero .wrap{position:relative;text-align:center;padding-bottom:60px}
+.logo{font-family:var(--px);font-size:clamp(26px,6.4vw,62px);line-height:1.15;color:#c8c8c8;letter-spacing:2px;
+  text-shadow:4px 4px 0 #3b3b3b,8px 8px 0 #000;-webkit-text-stroke:2px #000;paint-order:stroke fill}
+.logo small{display:block;font-size:.34em;margin-top:14px;color:var(--gold);-webkit-text-stroke:0;text-shadow:3px 3px #3a2f00;letter-spacing:1px}
+.splash{position:absolute;right:2%;bottom:-6px;font-family:var(--px);font-size:13px;color:var(--gold);text-shadow:2px 2px #3a2f00;transform:rotate(-14deg);animation:pop 1s steps(2) infinite alternate;white-space:nowrap}
+@keyframes pop{to{transform:rotate(-14deg) scale(1.08)}}
+.sum{max-width:640px;margin:34px auto 0;padding:16px 20px;text-align:left;font-size:24px}
+.menu{margin:30px auto 0;display:grid;gap:12px;max-width:420px}
+.menu .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ground{height:48px;background:var(--grass);border-top:8px solid var(--grass2);border-bottom:4px solid #000;position:relative}
+.ground::after{content:"";position:absolute;left:0;right:0;top:100%;height:24px;background:repeating-linear-gradient(90deg,var(--dirt) 0 32px,var(--dirt2) 32px 48px,var(--dirt) 48px 64px);}
+/* sections */
+section{padding:64px 0 40px}
+section:nth-of-type(even){background:var(--stone2);background-image:repeating-conic-gradient(#0000 0 25%,#ffffff0d 0 50%);background-size:32px 32px}
+section:nth-of-type(odd){background-color:var(--dirt);background-image:repeating-conic-gradient(#0000 0 25%,#0000001a 0 50%);background-size:32px 32px}
+h2{font-family:var(--px);font-size:clamp(16px,3vw,24px);line-height:1.4;margin-bottom:26px;color:#fff;text-shadow:3px 3px #000;display:flex;align-items:center;gap:14px}
+h2 i{display:inline-block;width:32px;height:32px;flex:none;border:3px solid #000}
+.pad{padding:22px}
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:20px}
+@media(max-width:800px){.two{grid-template-columns:1fr}}
+.pad h3{font-family:var(--px);font-size:12px;line-height:1.5;margin-bottom:12px}
+.pad p{margin-bottom:10px}
+.kv{list-style:none}
+.kv li{display:flex;justify-content:space-between;gap:10px;border-bottom:2px dashed #0003;padding:5px 0}
+.kv li b{font-weight:400;color:#444}
+.kv li span{text-align:right}
+/* inventory */
+.inv{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+@media(max-width:760px){.inv{grid-template-columns:1fr}}
+.slots{display:flex;flex-wrap:wrap;gap:6px}
+.slot{position:relative;min-width:64px;height:64px;padding:6px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  background:#8b8b8b;border:3px solid;border-color:#373737 #fff #fff #373737;color:#fff;text-shadow:2px 2px #333;font-size:20px;line-height:1;text-align:center;cursor:default}
+.slot:hover{background:#a8a8c8}
+.slot u{width:20px;height:20px;border:2px solid #000;text-decoration:none;display:block}
+.slot::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);white-space:nowrap;background:#100010f0;border:3px solid #2a0a5e;color:#fff;padding:4px 10px;font-size:20px;opacity:0;pointer-events:none;z-index:5;text-shadow:none}
+.slot:hover::after,.slot:focus::after{opacity:1}
+/* quests */
+.q{margin-bottom:22px}
+.q h3{font-size:14px;margin-bottom:6px}
+.q .tag{font-family:var(--px);font-size:9px;background:var(--emerald);color:#04210f;border:3px solid #000;padding:5px 8px;float:right;margin-left:10px}
+.q p{font-size:24px;color:#333}
+.q ul{list-style:none;margin:10px 0 14px}
+.q li{padding-left:28px;position:relative;margin-bottom:4px}
+.q li::before{content:"";position:absolute;left:4px;top:7px;width:14px;height:14px;background:var(--emerald);border:2px solid #000}
+/* advancement toast */
+.adv{display:flex;gap:14px;align-items:flex-start;margin-bottom:16px;padding:12px 16px;background:#1b1b1b;border:4px solid #000;box-shadow:inset 0 0 0 4px #5a5a5a;color:#fff}
+.adv .ic{flex:none;width:56px;height:56px;border:4px solid #000;background:var(--gold);box-shadow:inset 4px 4px 0 #fff8,inset -4px -4px 0 #0004;display:grid;place-items:center;font-family:var(--px);font-size:16px;color:#3a2f00}
+.adv h3{font-family:var(--px);font-size:11px;line-height:1.5;color:var(--gold);margin-bottom:4px}
+.adv .d{font-family:var(--px);font-size:9px;color:#9fd;margin-bottom:6px;line-height:1.6}
+.adv p{margin:0;font-size:22px;color:#ddd}
+.adv li{list-style:none;color:#ddd;font-size:22px;margin-bottom:3px}
+.adv li::before{content:"› ";color:var(--gold)}
+/* xp */
+.xp{margin-top:14px;height:20px;background:#000;border:3px solid #000;position:relative}
+.xp i{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,#7cff3a 0 14px,#52c71f 14px 16px);transition:width 1.4s steps(20)}
+.lvl{display:inline-block;margin-top:12px;font-family:var(--px);font-size:22px;color:#7cff3a;text-shadow:3px 3px #1d3d0a}
+/* enchanted */
+.ench{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.it{padding:14px 16px 14px 76px;position:relative;min-height:84px}
+.it .g{position:absolute;left:14px;top:14px;width:48px;height:48px;border:4px solid #000;background:var(--dia);overflow:hidden}
+.it .g::after{content:"";position:absolute;inset:-100%;background:linear-gradient(115deg,transparent 40%,#c88bff99 50%,transparent 60%);animation:glint 2.8s linear infinite}
+@keyframes glint{from{transform:translateX(-50%)}to{transform:translateX(50%)}}
+.it b{display:block;font-weight:400;font-size:24px;line-height:1.1;color:#fff;text-shadow:2px 2px #333;color:#7be9ff}
+.it span{font-size:20px;color:#ccc}
+/* chat console */
+#term{height:340px;overflow-y:auto;padding:14px;background:#000a;color:#fff;border:4px solid #000;cursor:text;font-size:24px;text-shadow:2px 2px #222}
+#term div{margin-bottom:4px;white-space:pre-wrap;word-break:break-word}
+#term .y{color:var(--gold)} #term .c{color:var(--dia)} #term .r{color:#ff6b5b}
+#term .pr{display:flex;gap:8px}
+#cmd{flex:1;background:transparent;border:0;outline:0;color:#fff;font:inherit;text-shadow:inherit}
+/* contact */
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:760px){.cg{grid-template-columns:1fr}}
+.ci{display:block;padding:10px 12px;margin-bottom:8px;background:#8b8b8b;border:3px solid;border-color:#373737 #fff #fff #373737;color:#fff;text-shadow:2px 2px #333;word-break:break-all}
+.ci:hover{background:#a8a8c8}
+footer{background:#111;border-top:4px solid #000;padding:26px 0;text-align:center;font-family:var(--px);font-size:9px;line-height:2;color:#999}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s steps(5),transform .5s steps(5)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body data-time="day">
+<header><nav class="wrap">
+  <a class="brand" href="#top">KIRAN.WORLD</a>
+  <div class="links"><a href="#about">About</a><a href="#skills">Inventory</a><a href="#projects">Quests</a><a href="#experience">Advancements</a><a href="#education">XP</a><a href="#contact">Contact</a></div>
+  <button class="btn" id="tt" aria-label="Toggle day and night">Night</button>
+</nav></header>
+
+<div class="hero" id="top">
+  <div class="stars"></div><div class="orb"></div><div class="cloud"></div><div class="cloud b"></div><div class="cloud c"></div>
+  <div class="wrap">
+    <h1 class="logo">KIRAN SAMANTHA<small>Cybersecurity &amp; Networking</small></h1>
+    <span class="splash">Block the packets!</span>
+    <p class="sum mc">Computer Science graduate with a foundation in cybersecurity, networking and Python scripting. I design secure enterprise network simulations and build Python tools that automate network work. I’m looking to apply my troubleshooting skills in application security and vulnerability assessment.</p>
+    <div class="menu">
+      <a class="btn g" href="#projects">Singleplayer: view my projects</a>
+      <div class="row"><a class="btn" href="#contact">Multiplayer: contact me</a><a class="btn" href="#console">Open chat</a></div>
+    </div>
+  </div>
+  <div class="ground"></div>
+</div>
+
+<section id="about" class="reveal"><div class="wrap">
+  <h2><i style="background:var(--grass2)"></i>Player profile</h2>
+  <div class="two">
+    <div class="mc pad"><h3>About this player</h3>
+      <p>I’m a Computer Science and Engineering graduate (IoT &amp; Cybersecurity with Blockchain Technology) from Bengaluru.</p>
+      <p>I like understanding how networks fit together, how they break, and how to lock them down. My tools are Cisco Packet Tracer, Wireshark, Nmap and Python.</p>
+      <p>Most recently I interned in data science, validating datasets and building Power BI reports.</p></div>
+    <div class="mc pad"><h3>Stats</h3>
+      <ul class="kv">
+        <li><b>Name</b><span>Kiran Samantha D S</span></li>
+        <li><b>Base</b><span>HSR Layout, Bengaluru</span></li>
+        <li><b>Class</b><span>Security &amp; network engineer</span></li>
+        <li><b>Degree</b><span>B.E. CSE, 2022–2026</span></li>
+        <li><b>Looking for</b><span>AppSec / VAPT roles</span></li>
+      </ul></div>
+  </div>
+</div></section>
+
+<section id="skills" class="reveal"><div class="wrap">
+  <h2><i style="background:var(--gold)"></i>Inventory</h2>
+  <div class="inv" id="inv"></div>
+</div></section>
+
+<section id="projects" class="reveal"><div class="wrap">
+  <h2><i style="background:var(--emerald)"></i>Quest log</h2>
+  <article class="mc pad q"><span class="tag">COMPLETED</span>
+    <h3>Secure Multi-Branch Enterprise Network</h3>
+    <p>A multi-branch enterprise network designed and simulated in Cisco Packet Tracer.</p>
+    <ul><li>Configured VLANs, inter-VLAN routing, DHCP, OSPF and NAT.</li>
+    <li>Used ACLs to segment the network and control traffic between segments.</li>
+    <li>Enabled SSH for secure device administration.</li>
+    <li>Validated connectivity and behaviour through structured testing and troubleshooting.</li></ul>
+    <div class="slots"><span class="slot" data-tip="Cisco Packet Tracer"><u style="background:#3b8fd8"></u>CPT</span><span class="slot" data-tip="VLANs and inter-VLAN routing"><u style="background:#d8a13b"></u>VLAN</span><span class="slot" data-tip="OSPF routing"><u style="background:#9b59d8"></u>OSPF</span><span class="slot" data-tip="Access control lists"><u style="background:#d8412f"></u>ACL</span><span class="slot" data-tip="Secure Shell"><u style="background:#2fd36b"></u>SSH</span></div>
+  </article>
+  <article class="mc pad q"><span class="tag">COMPLETED</span>
+    <h3>Python Network Backup &amp; Health Check Tool</h3>
+    <p>An automation tool that connects to network devices over SSH using Netmiko.</p>
+    <ul><li>Automates configuration backups.</li>
+    <li>Monitors interface status.</li>
+    <li>Generates reports that highlight inactive interfaces, to support routine maintenance and visibility.</li></ul>
+    <div class="slots"><span class="slot" data-tip="Python scripting"><u style="background:#ffd83a"></u>Py</span><span class="slot" data-tip="Netmiko over SSH"><u style="background:#3fe0d0"></u>Net</span><span class="slot" data-tip="Config backups"><u style="background:#8b8b8b"></u>Bak</span></div>
+  </article>
+</div></section>
+
+<section id="experience" class="reveal"><div class="wrap">
+  <h2><i style="background:#9b59d8"></i>Advancements</h2>
+  <div class="adv"><div class="ic">DS</div><div><h3>Advancement made! Data Science Intern</h3><div class="d">Tech Fortune · 02/2026 – 05/2026</div>
+    <ul><li>Analyzed and validated datasets to find patterns, errors and inconsistencies.</li><li>Built visualizations and reports in Power BI and met assigned deadlines.</li></ul></div></div>
+  <div class="adv"><div class="ic">IDS</div><div><h3>Advancement made! Researcher</h3><div class="d">Activity</div><p>Authored research material on Intrusion Detection Systems.</p></div></div>
+  <div class="adv"><div class="ic">CTF</div><div><h3>Advancement made! Flag Hunter</h3><div class="d">Activity</div><p>Participated in a CTF organised by CySecK.</p></div></div>
+  <div class="adv"><div class="ic">&lt;/&gt;</div><div><h3>Advancement made! Competitor</h3><div class="d">Activity</div><p>Participated in a Developer Coding Competition.</p></div></div>
+</div></section>
+
+<section id="education" class="reveal"><div class="wrap">
+  <h2><i style="background:#7cff3a"></i>Experience levels</h2>
+  <div class="two">
+    <div class="mc pad"><h3>B.E. Computer Science &amp; Engineering</h3>
+      <p>IoT &amp; Cybersecurity with Blockchain Technology<br>Mangalore Institute of Technology &amp; Engineering · 2022–2026</p>
+      <span class="lvl">LVL 8.47 CGPA</span><div class="xp"><i data-w="84.7"></i></div></div>
+    <div class="mc pad">
+      <h3>Earlier levels</h3>
+      <p><b>Senior Secondary (12th)</b>, KSEEB, 2020–2022<br>87.8%</p><div class="xp"><i data-w="87.8"></i></div>
+      <p style="margin-top:16px"><b>Secondary School (SSLC)</b>, CBSE, 2019–2020<br>70.8%</p><div class="xp"><i data-w="70.8"></i></div></div>
+  </div>
+</div></section>
+
+<section id="certifications" class="reveal"><div class="wrap">
+  <h2><i style="background:var(--dia)"></i>Enchanted items</h2>
+  <div class="ench">
+    <div class="mc it"><div class="g"></div><b>CCNA Course</b><span>Networkers Home · Completed</span></div>
+    <div class="mc it"><div class="g"></div><b>Python 101 for Data Science</b><span>IBM / Cognitive Class</span></div>
+    <div class="mc it"><div class="g"></div><b>Generative AI Real World Projects in Python</b><span>Udemy</span></div>
+    <div class="mc it"><div class="g"></div><b>Data Visualisation: Empowering Business with Effective Insights</b><span>Forage · Feb 2026</span></div>
+    <div class="mc it"><div class="g"></div><b>Data Analytics Job Simulation</b><span>Deloitte · Feb 2026</span></div>
+  </div>
+</div></section>
+
+<section id="console" class="reveal"><div class="wrap">
+  <h2><i style="background:var(--red)"></i>Chat</h2>
+  <div class="dark pad" style="padding:16px"><div id="term"><div id="out"></div><div class="pr"><span class="y">&gt;</span><input id="cmd" autocomplete="off" spellcheck="false" aria-label="Type a command"></div></div></div>
+</div></section>
+
+<section id="contact" class="reveal"><div class="wrap">
+  <h2><i style="background:var(--gold)"></i>Join my server</h2>
+  <div class="cg">
+    <div class="mc pad"><h3>Open to entry-level roles</h3><p>I’m looking for roles in application security, vulnerability assessment and network security. Send me a message.</p>
+      <a class="btn g" href="mailto:kiransamantha995@gmail.com">Send an email</a></div>
+    <div class="mc pad"><h3>Server addresses</h3>
+      <a class="ci" href="mailto:kiransamantha995@gmail.com">Mail: kiransamantha995@gmail.com</a>
+      <a class="ci" href="https://www.linkedin.com/in/kiransamantha/" target="_blank" rel="noopener">LinkedIn: linkedin.com/in/kiransamantha</a>
+      <a class="ci" href="tel:+916362235808">Phone: +91 636 223 5808</a>
+      <a class="ci" href="#top">Spawn point: HSR Layout, Bengaluru</a></div>
+  </div>
+</div></section>
+<footer>© 2026 KIRAN SAMANTHA D S<br>BUILT BLOCK BY BLOCK</footer>
+
+<script>
+const G=[
+ ["Security fundamentals","#d8412f",["Cryptography","Network security","IDS concepts","ACLs","SSH"]],
+ ["Networking","#3b8fd8",["OSI & TCP/IP","IP addressing","Subnetting","VLANs","OSPF","DHCP","DNS","NAT"]],
+ ["Programming","#ffd83a",["Python","C","Java","Automation"]],
+ ["Security tools","#2fd36b",["Wireshark","Nmap","Packet Tracer","Netmiko"]],
+ ["Operating systems","#9b59d8",["Windows","Linux (basics)"]],
+ ["Core skills","#3fe0d0",["Analytical thinking","Troubleshooting","Communication","Teamwork","Adaptability"]]];
+const inv=document.getElementById('inv');
+G.forEach(([t,c,a])=>{const d=document.createElement('div');d.className='mc pad';
+ d.innerHTML='<h3>'+t+'</h3><div class="slots">'+a.map(s=>'<span class="slot" tabindex="0" data-tip="'+s.replace(/&/g,'&amp;')+'"><u style="background:'+c+'"></u>'+s.replace(/&/g,'&amp;').split(' ')[0].slice(0,8)+'</span>').join('')+'</div>';inv.appendChild(d)});
+// reveal + xp
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');x.target.querySelectorAll('[data-w]').forEach(b=>b.style.width=b.dataset.w+'%')}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(s=>io.observe(s));
+// day/night
+const tt=document.getElementById('tt');
+tt.onclick=()=>{const n=document.body.dataset.time==='day'?'night':'day';document.body.dataset.time=n;tt.textContent=n==='day'?'Night':'Day'};
+// chat console
+const out=document.getElementById('out'),cmd=document.getElementById('cmd'),term=document.getElementById('term');
+const say=(t,c)=>{const d=document.createElement('div');if(c)d.className=c;d.textContent=t;out.appendChild(d);term.scrollTop=term.scrollHeight};
+const C={
+ help:()=>say('Commands: about, skills, projects, experience, education, certs, contact, time set day|night, clear','y'),
+ about:()=>say('Kiran Samantha D S: CS graduate into cybersecurity, networking and Python automation.','c'),
+ skills:()=>say('Cryptography, ACLs, SSH, VLANs, OSPF, NAT, Python, C, Java, Wireshark, Nmap, Netmiko, Linux.','c'),
+ projects:()=>say('1) Secure Multi-Branch Enterprise Network  2) Python Network Backup & Health Check Tool','c'),
+ experience:()=>say('Data Science Intern at Tech Fortune, 02/2026 – 05/2026.','c'),
+ education:()=>say('B.E. CSE (IoT & Cybersecurity with Blockchain), MITE, CGPA 8.47.','c'),
+ certs:()=>say('CCNA course, IBM Python 101, Udemy GenAI, Forage Data Viz, Deloitte Data Analytics.','c'),
+ contact:()=>say('kiransamantha995@gmail.com | linkedin.com/in/kiransamantha | +91 636 223 5808','c'),
+ clear:()=>{out.innerHTML=''}};
+say('Welcome to Kiran’s world. Type help to see commands.','y');
+cmd.addEventListener('keydown',e=>{if(e.key!=='Enter')return;let v=cmd.value.trim().toLowerCase().replace(/^\//,'');cmd.value='';if(!v)return;say('<Visitor> '+v);
+ const m=v.match(/^time set (day|night)$/);
+ if(m){document.body.dataset.time=m[1];tt.textContent=m[1]==='day'?'Night':'Day';say('Set the time to '+m[1],'y')}
+ else if(C[v])C[v]();else say('Unknown command: '+v+'. Type help.','r')});
+term.addEventListener('click',()=>cmd.focus());
+</script>
+</body>
+</html>
